@@ -13,7 +13,7 @@ group "default" {
 variable "NETBIRD_RELEASES" {
     default = [
         "latest",
-        "0.83.2",
+        "0.84.0",
     ]
 }
 
