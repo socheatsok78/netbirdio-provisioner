@@ -14,6 +14,9 @@ variable "NETBIRD_RELEASES" {
     default = [
         "latest",
         "0.85.0",
+        "0.85.1",
+        "0.85.2",
+        "0.86.0",
     ]
 }
 
